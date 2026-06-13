@@ -1,8 +1,8 @@
 ## RCS接口说明
 
-### 1.1 RCS文本发送
+### 1.1 RCS模板发送
 > #### 1.1.1 接口地址：
-          http://ip:port/rcs/basicsend/v3
+          http://ip:port/rcs/sendtemp/v3
 > #### 1.1.2 请求示例：
 
 POST 请求   JSON格式
@@ -12,7 +12,11 @@ POST 请求   JSON格式
     "spid":"XXX",
     "pwd":"XXX",
     "phones":"0062862565898,0062862565866",
-    "message":"48656C6C6F20776F726C64",
+    "tcode": 112333,
+    "tpram": {
+              "custom_param1": "xxxxxxx",
+              "custom_param2": "xxxxxxx"
+            },
     "sid":"123",
     "timestamp":"1658199144",
     "senderid":"UNICO"
@@ -28,7 +32,7 @@ POST 请求   JSON格式
 | spid |String| 是  | 发送账号  |
 | pwd  |String| 是  | 密码，见特别说明1|
 | phones|String| 是|  接收号码,最大1000条,英文逗号分割 |		
-|message|	String	|是|	文本内容（UTF-8编码后转16进制）例如：Hello world，经过编码后变成48656C6C6F20776F726C64|
+|tcode|	String	|是|	模板编码|
 |timestamp	|String	|是|	时间戳|
 |sid	|String	|否	|自定义流水号（1-24位数字+字母）|
 |senderid|	String	|否	|指定senderid发送|
