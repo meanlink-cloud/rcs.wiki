@@ -33,6 +33,7 @@ POST 请求   JSON格式
 | pwd  |String| 是  | 密码，见特别说明1|
 | phones|String| 是|  接收号码,最大1000条,英文逗号分割 |		
 |tcode|	String	|是|	模板编码|
+|tpram|	String	|否|	模板参数|
 |timestamp	|String	|是|	时间戳|
 |sid	|String	|否	|自定义流水号（1-24位数字+字母）|
 |senderid|	String	|否	|指定senderid发送|
