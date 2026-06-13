@@ -32,9 +32,9 @@ POST request JSON format
 |---|---|---|---|
 | spid |String| yes| sending account|
 | pwd |String| Yes| Password, see Special Note 1|
-| phones|String | Yes| SMS receiving numbers, up to 1000, separated by commas|		
-|tcode| 	String|template code|
-|tpram| 	String|template params|
+| phones|String | Yes| RCS receiving numbers, up to 1000, separated by commas|		
+|tcode| 	String| Yes|template code|
+|tpram| 	String| Yes|template params|
 |timestamp 	|String|Yes|Timestamp|
 | sid 	|String|No|Custom serial number (1-24 digits + letters)|
 | senderid | 	String|No|Specify senderid to send|
