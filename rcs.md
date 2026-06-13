@@ -126,7 +126,7 @@ rpts
 |phone	|String|	是	|手机号码|
 |sid	|String|	否	|自定义流水号|
 |evtime |String|	是	|时间（errcode为action则是点击时间，read是阅读时间，否则为回执时间）|
-|errcode|	String|	是	|回执错误码（参考1.5.2回执报告错误码对照表）|
+|errcode|	String|	是	|回执错误码（参考1.4.2回执报告错误码对照表）|
 
 
 ### 1.3 上行推送
