@@ -37,7 +37,6 @@ POST 请求   JSON格式
 |timestamp	|String	|是|	时间戳|
 |sid	|String	|否	|自定义流水号（1-24位数字+字母）|
 |senderid|	String	|否	|指定senderid发送|
-|
 
 特别说明1：
 密文传输加密规则：
